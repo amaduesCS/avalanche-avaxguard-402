@@ -1,0 +1,33 @@
+{
+  "name": "avaxguard-402",
+  "version": "1.0.0",
+  "description": "Non-custodial EIP-3009 + HTTP 402 (x402) AI Agent Spend Policy Firewall for Avalanche C-Chain, Fuji Testnet, and Warp/ICM cross-L1 receipts",
+  "type": "module",
+  "license": "MIT",
+  "main": "./sdk/avaxguard.mjs",
+  "types": "./sdk/avaxguard.d.ts",
+  "exports": {
+    ".": {
+      "types": "./sdk/avaxguard.d.ts",
+      "import": "./sdk/avaxguard.mjs"
+    }
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/sdk.test.mjs",
+    "probe": "node scripts/probe-avax-rpc.mjs",
+    "test:contracts": "cd contracts && forge test -vv"
+  },
+  "keywords": [
+    "avalanche",
+    "c-chain",
+    "x402",
+    "eip-3009",
+    "usdc",
+    "ai-agent",
+    "spend-firewall",
+    "warp-icm"
+  ]
+}
