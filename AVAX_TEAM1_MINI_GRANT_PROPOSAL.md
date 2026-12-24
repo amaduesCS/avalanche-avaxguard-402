@@ -4,8 +4,8 @@
 **Requested Grant**: **`$10,000` USD** (Self-custody AVAX / native C-Chain USDC across 3 verifiable milestones)  
 **Category**: AI Agent Infrastructure · On-Chain Payments (`x402` / EIP-3009) · Security & Developer Tooling  
 **License**: `MIT` (100% Open-Source Public Good)  
-**Public Repository**: https://github.com/Shah-Limon/avalanche-avaxguard-402  
-**Live Interactive Studio**: https://shah-limon.github.io/devcrypto-hub/avaxguard/
+**Public Repository**: https://github.com/amaduesCS/avalanche-avaxguard-402  
+**Live Interactive Studio**: https://amaduescs.github.io/devcrypto-hub/avaxguard/
 
 ---
 
@@ -32,7 +32,7 @@ Unlike slide-deck proposals, **`AvaxGuard-402` already ships a complete, tested,
 | **Foundry Test & Fuzz Suite (`AvaxGuard402.t.sol`)** | **24/24 Pass** | 21 targeted security/unit tests + **3 fuzz suites × 256 runs = 768 fuzz runs** (rolling 24h cap invariant, boundary-burst defense, gasless EIP-3009 funding/settlement, replay nonce, prompt-injection overspend, rogue merchant/subnet, Guardian 1-tx freeze & Owner cold evacuation). |
 | **Zero-Dependency Node 22 SDK (`sdk/avaxguard.mjs`)** | **10/10 Pass** | Pure-JS Ethereum Keccak-256, EIP-712/EIP-3009 typed-data builders, HTTP `402` header parser/verifier (`WWW-Authenticate` & Base64-JSON `PAYMENT-REQUIRED`), deterministic simulator + full `.d.ts` TypeScript declarations. |
 | **Live Avalanche RPC Verification (`scripts/probe-avax-rpc.mjs`)** | **Verified Live** | Confirmed C-Chain (`43114`, block `103,940,392`) and Fuji (`43113`, block `63,171,099`) native USDC `1,852`-byte bytecode and bit-exact EIP-712 `DOMAIN_SEPARATOR()` match on both networks. |
-| **Zero-CDN Interactive Studio (`web/index.html`)** | **Live & QA'd** | Hosted at [shah-limon.github.io/devcrypto-hub/avaxguard/](https://shah-limon.github.io/devcrypto-hub/avaxguard/) with 4 one-click live scenarios, EIP-712/EIP-3009 inspector, and 24-bucket visualizer — audited via headless Playwright (`1440×900` & `390×844`, `0` errors, `0px` overflow). |
+| **Zero-CDN Interactive Studio (`web/index.html`)** | **Live & QA'd** | Hosted at [amaduescs.github.io/devcrypto-hub/avaxguard/](https://amaduescs.github.io/devcrypto-hub/avaxguard/) with 4 one-click live scenarios, EIP-712/EIP-3009 inspector, and 24-bucket visualizer — audited via headless Playwright (`1440×900` & `390×844`, `0` errors, `0px` overflow). |
 
 ---
 
@@ -68,6 +68,6 @@ All milestones are scoped for rapid **6-week delivery** with public, verifiable 
 
 ## 6. Contact & Submission Links
 
-- **GitHub Repository**: https://github.com/Shah-Limon/avalanche-avaxguard-402
-- **Live Interactive Studio**: https://shah-limon.github.io/devcrypto-hub/avaxguard/
+- **GitHub Repository**: https://github.com/amaduesCS/avalanche-avaxguard-402
+- **Live Interactive Studio**: https://amaduescs.github.io/devcrypto-hub/avaxguard/
 - **Payout Preference**: Self-custody Avalanche C-Chain EVM address (`AVAX` or native `USDC`)

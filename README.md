@@ -7,8 +7,8 @@
 [![Foundry Tests](https://img.shields.io/badge/Forge_Tests-24%2F24_Pass_(768_Fuzz)-10B981.svg)](./contracts/test/AvaxGuard402.t.sol)
 [![Node 22 SDK](https://img.shields.io/badge/Node_22_SDK-10%2F10_Pass_(Zero_Deps)-10B981.svg)](./sdk/avaxguard.mjs)
 
-- **Live Interactive Studio**: https://shah-limon.github.io/devcrypto-hub/avaxguard/
-- **Public GitHub Repository**: https://github.com/Shah-Limon/avalanche-avaxguard-402
+- **Live Interactive Studio**: https://amaduescs.github.io/devcrypto-hub/avaxguard/
+- **Public GitHub Repository**: https://github.com/amaduesCS/avalanche-avaxguard-402
 - **Team1 Mini Grant Proposal**: [AVAX_TEAM1_MINI_GRANT_PROPOSAL.md](./AVAX_TEAM1_MINI_GRANT_PROPOSAL.md)
 
 ---

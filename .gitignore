@@ -15,3 +15,5 @@ contracts/lcov.info
 *.swp
 node_modules/
 *.png
+*.mp4
+dist/
